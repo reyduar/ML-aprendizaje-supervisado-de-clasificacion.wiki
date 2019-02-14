@@ -1,0 +1,45 @@
+# Descripción del problema a solucionar
+
+Clasificación del articulos por beats/subjects. 
+
+# Objectivo
+
+Con este trabajo se propone entrenar un modelo para clasificar automaticamente articulos de acuerdo a un conjunto de beats, utilizando la información de los articulos y evaluamos con un algoritmo de aprendizaje automatico supervisado para clasificación de texto, para nuestro caso el mejor algoritmo es el de "maquina de vectores de soporte" (Support Vector Machine (SVM)) pues presenta con mayor valor de exactitud.
+
+# Metodologia
+
+Necesitamos familiarizarnos con la fuente de datos, conocer la estructura de un articulo, pre-procesar la información para implementar el algoritmo de clasificación y comenzar el desarrollo tecnico del trabajo que se detalla a continuación;
+
+1. Preparar un archivo con estructura JSON con 100 articulos para las primeras pruebas.
+2. Instalación de Python, el lenguaje principal utilizado en los scripts del proyecto.
+3. Instalación y configuración de Jupyter notebook, donde realizaremos las tareas de programación.
+4. Instalación de Pandas, librería que facilita y agiliza el análisis de datos con el lenguaje de programación Python.
+5. Instalación de NLTK, una plataforma para construir programas con el lenguaje Python para trabajar con datos de lenguaje humano. Esta proporciona interfaces fáciles de usar con un conjunto librerías de procesamiento de texto para clasificación, división del texto en palabras, derivación, etiquetado, análisis y razonamiento semántico.
+6. Obtener los articulos proporcionados por el dba del equipo.
+
+El siguiente paso en el desarrollo del trabajo es el análisis del contenido de los articulos y la aplicación de técnicas de minería de texto, para esto se realizó los siguientes pasos:
+
+1. Tomamos un conjunto de articulos y utilizando las librerías previamente instaladas, realizamos el procesamiento de los articulos. Esto incluye la tokenización, la eliminación de palabras vacías (palabras sin significado como artículos, pronombres, preposiciones, etc.), transformación de cada palabra en su raíz, filtrado de la raíz y la representación de características.
+
+2. Clasificar manualmente las muestras de articulos utilizadas en el proyecto, con el propósito de tener un conjunto de entrenamiento clasificado correctamente.
+
+3. Se toma los beats seleccionados para utilizarlas en el algoritmo.
+
+4. El conjunto de datos entrenados se introdujo en el sistema y se realizó pruebas con nuevos conjuntos de datos, con el fin de clasificar nuevas muestras.
+
+5. Se calculó las métricas de precisión, exactitud y F-score, de los resultados obtenidos al aplicar el algoritmo.
+
+6. Pruebas de funcionamiento del modelo de clasificación.
+
+7. Análisis y mejora de los resultados.
+
+# Algoritmos de aprendizaje automatico
+* El Algoritmo Bayes Naive Multinomial
+* Los arboles de decisión, 
+* kNN,
+* Support Vector Machine (SVM)
+
+
+
+
+
