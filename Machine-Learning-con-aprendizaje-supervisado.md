@@ -7,7 +7,7 @@ Ejemplo:
 
 # Objectivo
 
-Con este trabajo se propone entrenar un modelo para clasificar automaticamente articulos de acuerdo a un conjunto de beats, utilizando la información de los articulos y evaluamos con un algoritmo de aprendizaje automatico supervisado para clasificación de texto, para nuestro caso el mejor algoritmo es el de "maquina de vectores de soporte" (Support Vector Machine (SVM)) pues presenta con mayor valor de exactitud.
+Con este trabajo se propone entrenar un modelo para clasificar automaticamente articulos de acuerdo a un conjunto de beats, utilizando la información de los articulos y evaluamos con un algoritmo de aprendizaje automatico supervisado para clasificación de texto, para nuestro caso el mejor algoritmo es el de "Maquina de Soporte Vectorial" (Support Vector Machine (SVM)) pues presenta con mayor valor de exactitud.
 
 # Metodologia
 
