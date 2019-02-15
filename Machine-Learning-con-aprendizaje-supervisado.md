@@ -13,7 +13,7 @@ Con este trabajo se propone entrenar un modelo para clasificar automaticamente a
 
 Necesitamos familiarizarnos con la fuente de datos, conocer la estructura de un articulo, pre-procesar la información para implementar el algoritmo de clasificación y comenzar el desarrollo tecnico del trabajo que se detalla a continuación;
 
-1. Preparar un archivo con estructura JSON con 100 articulos para las primeras pruebas.
+1. Preparar un archivo con estructura CSV con 100 articulos para las primeras pruebas.
 ```
 [
     {
