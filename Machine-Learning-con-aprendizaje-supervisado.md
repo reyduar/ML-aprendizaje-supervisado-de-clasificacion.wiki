@@ -11,9 +11,11 @@ Con este trabajo se propone entrenar un modelo para clasificar automaticamente a
 
 # Metodologia
 
-Necesitamos familiarizarnos con la fuente de datos, conocer la estructura de un articulo, pre-procesar la información para implementar el algoritmo de clasificación y comenzar el desarrollo tecnico del trabajo que se detalla a continuación;
+Necesitamos familiarizarnos con la fuente de datos, conocer la estructura de un articulo, pre-procesar la información para implementar el algoritmo de clasificación y comenzar el desarrollo técnico del trabajo que se detalla a continuación;
 
-1. Preparar un archivo con estructura CSV con 100 articulos para las primeras pruebas.
+1. Preparar una base de datos Mongo con la estructura de los datos procesadas para las primeras pruebas.
+
+Ejemplo:
 ```
 [
     {
@@ -44,9 +46,9 @@ El siguiente paso en el desarrollo del trabajo es el análisis del contenido de 
 
 3. Se toma los beats seleccionados para utilizarlas en el algoritmo.
 
-4. El conjunto de datos entrenados se introdujo en el sistema y se realizó pruebas con nuevos conjuntos de datos, con el fin de clasificar nuevas muestras.
+4. El conjunto de datos entrenados se introduce en el sistema y se realiza pruebas con nuevos conjuntos de datos, con el fin de clasificar nuevas muestras.
 
-5. Se calculó las métricas de precisión, exactitud y F-score, de los resultados obtenidos al aplicar el algoritmo.
+5. Se debe calcular las métricas de precisión, exactitud y F-score, de los resultados obtenidos al aplicar el algoritmo.
 
 6. Pruebas de funcionamiento del modelo de clasificación.
 
