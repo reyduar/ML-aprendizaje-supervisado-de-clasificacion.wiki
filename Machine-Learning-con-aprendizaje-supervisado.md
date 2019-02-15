@@ -7,7 +7,7 @@ Ejemplo:
 
 # Objectivo
 
-Con este trabajo se propone entrenar un modelo para clasificar automaticamente articulos de acuerdo a un conjunto de beats, utilizando la información de los articulos y evaluamos con un algoritmo de aprendizaje automatico supervisado para clasificación de texto, para nuestro caso el mejor algoritmo es el de "Maquina de Soporte Vectorial" (Support Vector Machine (SVM)) pues presenta con mayor valor de exactitud.
+Con este trabajo se propone entrenar un modelo para clasificar automaticamente articulos de acuerdo a un conjunto de beats, utilizando la información de los articulos y evaluamos con un algoritmo de aprendizaje automatico supervisado para clasificación de texto, para nuestro caso el mejor algoritmo es el de "Maquina de Soporte Vectorial" (Support Vector Machine (SVM)) pues presenta mayor valor en la mineria de datos.
 
 # Metodologia
 
@@ -57,6 +57,32 @@ El siguiente paso en el desarrollo del trabajo es el análisis del contenido de 
 * Los arboles de decisión, 
 * kNN,
 * Support Vector Machine (SVM)
+
+# Procesos de aprendizaje automatico
+
+[![procesos-ml.png](https://i.postimg.cc/bvVvtg2z/procesos-ml.png)](https://postimg.cc/VSM1yjRT)
+
+# Herramientas de desarrollo
+
+* Anaconda (https://www.anaconda.com/distribution/) con python 3.7
+* Junyper Notebook
+
+# Packetes necesarios para ML
+* scikit-learn
+* pandas
+* nltk
+* matplotlib
+* numpy
+
+> Importante: Los paquetes se puede instalar directamente desde Junyper Notebook con el siguiente comando;
+
+```
+import sys
+!{sys.executable} -m pip install nombre_paquete
+```
+
+
+
 
 
 
